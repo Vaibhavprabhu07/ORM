@@ -60,7 +60,8 @@ admin.site.register(Student_DB, Student_DBAdmin)
 
 ## OUTPUT
 
-![alt text](<Screenshot 2026-12-05 205012.png>)
+
+<img width="960" height="500" alt="Screenshot 2026-12-09 200850" src="https://github.com/user-attachments/assets/f3528cf0-3b01-4b68-b9d2-eaee5af8febd" />
 
 
 
